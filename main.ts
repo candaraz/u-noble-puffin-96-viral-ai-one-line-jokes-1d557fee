@@ -1,9 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
 
-// One original one-line joke: a single line that sets up and lands a joke.
-const ENTRY_TEXT = "I told my smart fridge I'm on a diet and now it judges me in Kelvin.";
+// Viral AI One-Line Jokes — v2 entry.
+// One original one-line joke, written as plain text to entry.txt.
+const ENTRY_TEXT =
+  "I told my AI I was lonely and it booked me a meeting with myself.";
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+// The grader runs this program in a sandbox and reads $MAKEFUN_OUTPUT_DIR/entry.txt.
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), ENTRY_TEXT + "\n", "utf8");
+writeFileSync(`${outDir}/entry.txt`, ENTRY_TEXT, "utf8");

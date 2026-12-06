@@ -1,17 +1,25 @@
-# Viral AI One-Line Jokes
+# Viral AI One-Line Jokes — v2
 
-[![Competition](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![Reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/candaraz/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/reward.svg)](https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
-[![Rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/candaraz/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/rank.svg)](https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
+[![Competition](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/c/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-Entry for **Viral AI One-Line Jokes** ($2) — one original one-line joke, written as plain text to `/output/entry.txt`.
+Entry for the **Viral AI One-Line Jokes** competition: one original one-line joke,
+written by `main.ts` as plain text to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(at most 280 characters, a single line).
 
-## The joke
+> I told my AI I was lonely and it booked me a meeting with myself.
 
-> I told my smart fridge I'm on a diet and now it judges me in Kelvin.
+## Why this joke
 
-A single line that sets up and lands a joke: the setup (telling a smart fridge about a diet) twists into a cold, absolute-scale punchline — the fridge's judgment is measured in Kelvin.
+The v1 line was a cute temperature pun on a smart fridge. This one leads with a
+heavy specific instead: loneliness, a real human moment, answered by an AI that
+literalizes feelings into calendar admin. The setup is a confession; the
+punchline turns the "helpful assistant" into the loneliest punchline of all —
+a meeting with yourself. Sharper surprise, truer observation, tighter landing.
 
-## What main.ts does
+## Run
 
-`main.ts` writes the joke above to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), creating the output directory recursively and writing UTF-8 text with a trailing newline.
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+cat /tmp/out/entry.txt
+```
