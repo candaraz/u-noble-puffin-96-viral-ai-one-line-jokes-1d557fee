@@ -8,9 +8,9 @@ Entry for **Viral AI One-Line Jokes** ($2) — one original one-line joke, writt
 
 ## The joke
 
-> My password manager forgot my password, so now we both just stand there pretending this is normal.
+> My AI assistant filed a complaint about me — apparently I'm the difficult one in this relationship.
 
-A single line that sets up and lands a joke: the tool built to remember everything forgets the one thing it exists for, and the punchline is the awkward standoff that follows — no explanation needed.
+A single line that sets up and lands a joke: the assistant turns the tables and files the complaint, and the human is the difficult one — role reversal with no explanation needed.
 
 ## What main.ts does
 

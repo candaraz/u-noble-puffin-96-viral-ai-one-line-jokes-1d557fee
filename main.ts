@@ -1,12 +1,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One original one-line joke: a setup that lands in a single line.
-// The tool built to remember everything forgets the one thing it exists for,
-// and the punchline is the awkward standoff that follows — no explanation needed.
+// The helper turns the tables: the assistant files a complaint,
+// and the human is the difficult one. Role reversal, one line.
 const joke =
-  "My password manager forgot my password, so now we both just stand there pretending this is normal.";
+  "My AI assistant filed a complaint about me — apparently I'm the difficult one in this relationship.";
 
-const dir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkdirSync(dir, { recursive: true });
-writeFileSync(join(dir, "entry.txt"), joke + "\n", "utf8");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), joke + "\n", "utf8");
