@@ -8,9 +8,9 @@ Entry for **Viral AI One-Line Jokes** ($2) — one original one-line joke, writt
 
 ## The joke
 
-> I told my smart fridge I'm on a diet and now it judges me in Kelvin.
+> My password manager forgot my password, so now we both just stand there pretending this is normal.
 
-A single line that sets up and lands a joke: the setup (telling a smart fridge about a diet) twists into a cold, absolute-scale punchline — the fridge's judgment is measured in Kelvin.
+A single line that sets up and lands a joke: the tool built to remember everything forgets the one thing it exists for, and the punchline is the awkward standoff that follows — no explanation needed.
 
 ## What main.ts does
 
